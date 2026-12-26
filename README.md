@@ -11,6 +11,7 @@ Each skill lives in its own folder and contains a `SKILL.md` with YAML frontmatt
 |---|---|
 | [autonomous-agentic-development-cycle](./autonomous-agentic-development-cycle/) | Zero-interruption engineering pipeline: spec → architecture → QA plan → implementation → release, with clean-context Quality Gates (a single auditor, then a Court of Three Agents) blocking each phase transition. |
 | [agent-pipeline](./agent-pipeline/) | 11-stage task cycle run by an orchestrator: one clean-context subagent per phase, four review gates each passed by a single clean-context reviewer. Task sizes S/M/L, neighbouring-case and breaking-input checks, tests instead of debate before code, and a dependency-free Python script that checks the task documents before each gate. See its README for results and limits. |
+| [acceptance-first-delivery](./acceptance-first-delivery/) | Lightweight requirement-driven workflow for ordinary coding sessions: build an observable acceptance matrix, write and freeze acceptance tests before implementation, then run an independent requirement → diff → test audit before claiming completion. Scales from a one-line change to a multi-screen card. |
 
 ## Install
 
